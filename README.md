@@ -1,5 +1,11 @@
 # terraform-aws-aurora-serverless-mysql-alarms
 
+> [!WARNING]
+> **Deprecated.** This module no longer receives updates and has no replacement,
+> because AWS has retired Aurora Serverless v1. Published versions stay
+> available. For alarms on other Aurora clusters, see
+> [rds-aurora-alarms](https://github.com/truemark/terraform-aws-modules/tree/main/modules/rds-aurora-alarms).
+
 This repo defines alarms specific to MySQL on RDS Aurora Serverless v1.
 
 Each alarm listed below is created by default. Creation can be disabled by setting the associated alarm create parameter to false. For example, to not create the alarm serverless_database_capacity, set the parameter create_serverless_database_capacity_alarm to false.
